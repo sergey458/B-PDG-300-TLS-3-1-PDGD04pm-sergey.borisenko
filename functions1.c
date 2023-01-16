@@ -6,7 +6,6 @@
 */
 #include "int_list.h"
 #include <stddef.h>
-#include <stdio.h>
 
 unsigned int int_list_get_size(int_list_t list)
 {
@@ -17,4 +16,11 @@ unsigned int int_list_get_size(int_list_t list)
         compteur++;
     }
     return compteur;
+}
+
+bool int_list_is_empty(int_list_t list)
+{
+    if (list->next == NULL)
+        return true;
+    return false;
 }

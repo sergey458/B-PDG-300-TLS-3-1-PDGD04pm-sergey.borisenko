@@ -7,6 +7,7 @@
 #include "int_list.h"
 #include <stddef.h>
 
+// 1
 unsigned int int_list_get_size(int_list_t list)
 {
     unsigned int compteur = 0;
@@ -18,9 +19,28 @@ unsigned int int_list_get_size(int_list_t list)
     return compteur;
 }
 
+// 2
 bool int_list_is_empty(int_list_t list)
 {
     if (list->next == NULL)
         return true;
     return false;
+}
+
+// 3
+void int_list_dump(int_list_t list)
+{
+
+}
+
+// 4
+bool int_list_add_elem_at_front(int_list_t *front_ptr, int elem)
+{
+    return true;
+}
+
+// 5
+bool int_list_add_elem_at_back(int_list_t *front_ptr, int elem)
+{
+    return true;
 }

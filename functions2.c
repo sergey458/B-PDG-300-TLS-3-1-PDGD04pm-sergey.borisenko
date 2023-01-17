@@ -4,6 +4,7 @@
 ** File description:
 ** 2nd Group of 5 functions
 */
+#include "int_list.h"
 
 // 6
 bool int_list_add_elem_at_position(int_list_t *front_ptr, int elem, unsigned int position)

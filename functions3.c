@@ -4,6 +4,7 @@
 ** File description:
 ** 3rd Groupe of 5 functions
 */
+#include "int_list.h"
 
 // 11
 bool int_list_del_elem_at_back(int_list_t *front_ptr)

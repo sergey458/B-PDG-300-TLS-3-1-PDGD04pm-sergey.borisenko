@@ -6,20 +6,33 @@
 */
 #include "int_list.h"
 
-// 11
-bool int_list_del_elem_at_back(int_list_t *front_ptr)
+// 6
+bool int_list_add_elem_at_position(int_list_t *front_ptr, \
+int elem, unsigned int position)
 {
     return true;
 }
 
-// 12
-bool int_list_del_elem_at_position(int_list_t *front_ptr, unsigned int position)
+// 7
+int int_list_get_elem_at_front(int_list_t list)
 {
-    return true;
+    return 0;
 }
 
-// 13
-void int_list_clear(int_list_t *front_ptr)
+// 8
+int int_list_get_elem_at_back(int_list_t list)
 {
+    return 0;
+}
 
+// 9
+int int_list_get_elem_at_position(int_list_t list, unsigned int position)
+{
+    return 0;
+}
+
+// 10
+bool int_list_del_elem_at_front(int_list_t *front_ptr)
+{
+    return true;
 }

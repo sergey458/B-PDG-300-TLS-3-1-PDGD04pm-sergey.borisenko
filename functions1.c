@@ -7,6 +7,7 @@
 #include "int_list.h"
 #include <stddef.h>
 #include <stdio.h>
+#include <stdlib.h>
 
 // 1
 unsigned int int_list_get_size(int_list_t list)
@@ -40,6 +41,13 @@ void int_list_dump(int_list_t list)
 // 4
 bool int_list_add_elem_at_front(int_list_t *front_ptr, int elem)
 {
+    int_node_t *new_node = malloc(sizeof(*front_ptr));
+
+    if (new_node == NULL)
+        return false;
+    new_node->value = elem;
+    new_node->next = *front_ptr;
+    *front_ptr = new_node;
     return true;
 }
 

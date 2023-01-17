@@ -33,8 +33,7 @@ bool int_list_add_elem_at_front(int_list_t *front_ptr, int elem)
 // 5
 bool int_list_add_elem_at_back(int_list_t *front_ptr, int elem)
 {
-    int_node_t *first_node = NULL;
-    int_node_t *ptr_front_ptr = NULL;
+    int_node_t *first_node = NULL, *ptr_front_ptr = NULL;
 
     if (check_strcut_pointer(front_ptr) == 84)
         return false;

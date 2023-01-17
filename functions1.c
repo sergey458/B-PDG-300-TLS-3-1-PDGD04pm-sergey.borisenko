@@ -42,8 +42,7 @@ bool int_list_is_empty(int_list_t list)
 // 3
 void int_list_dump(int_list_t list)
 {
-    if (check_struct(list) != 84)
-    {
+    if (check_struct(list) != 84) {
         while (list->next != NULL) {
             printf("%d\n", list->value);
             list = list->next;
